@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Password</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Reset Password</h2>
+        <form id="reset-form">
+            <input type="text" id="reset-username" placeholder="Username" required>
+            <div class="input-row">
+                <input type="password" id="reset-code" placeholder="Reset Code" required autocomplete="one-time-code">
+                <button type="button" id="reset-toggle-code" class="mini-button">Show</button>
+            </div>
+            <div class="input-row">
+                <input type="password" id="reset-password" placeholder="New Password" required>
+                <button type="button" id="reset-toggle-password" class="mini-button">Show</button>
+            </div>
+            <p id="reset-caps" class="helper hidden">Caps Lock is on</p>
+            <p id="reset-helper" class="helper"></p>
+            <button type="submit" id="reset-submit" class="toggle-button">Change Password</button>
+        </form>
+        <p id="reset-message" class="error"></p>
+        <p><a href="login.html">Back to Login</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

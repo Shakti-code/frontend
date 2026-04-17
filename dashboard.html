@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Emotion Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">
+            <h1 id="user-greeting">Welcome</h1>
+            <p class="subtitle">Digital activity & emotion history</p>
+        </div>
+        <div class="content-wrapper">
+            <div class="panel panel-rect">
+                <div class="digital-block">
+                    <div class="digital-label">Current Time</div>
+                    <div id="clock-time" class="digital-value">--:--:--</div>
+                    <div id="clock-date" class="digital-sub">--</div>
+                </div>
+            </div>
+
+            <div class="panel panel-rect">
+                <div class="metrics">
+                    <div class="metric">
+                        <div class="digital-label">Active Time (Today)</div>
+                        <div id="active-today" class="digital-value">00:00:00</div>
+                    </div>
+                    <div class="metric">
+                        <div class="digital-label">Active Time (Total)</div>
+                        <div id="active-total" class="digital-value">00:00:00</div>
+                    </div>
+                    <div class="metric">
+                        <div class="digital-label">Emotion Entries</div>
+                        <div id="emotion-count" class="digital-value">0</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel panel-rect logs-panel">
+                <h3 class="panel-title">Emotion Data</h3>
+                <div class="table-wrap">
+                    <table class="logs-table">
+                        <thead>
+                            <tr>
+                                <th>Date & Time</th>
+                                <th>Emotion</th>
+                                <th>Active Time</th>
+                            </tr>
+                        </thead>
+                        <tbody id="emotion-logs-body">
+                            <tr><td colspan="3">Loading...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <button id="clear-logs" class="toggle-button">Clear Logs</button>
+            </div>
+
+            <div class="panel panel-rect">
+                <h3 class="panel-title">User Data</h3>
+                <pre id="user-data" class="user-data-pre">—</pre>
+            </div>
+
+            <div class="panel panel-rect">
+                <h3 class="panel-title">Actions</h3>
+                <button id="to-detection" class="toggle-button">Go to Detection</button>
+                <button id="logout-btn" class="toggle-button">Logout</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

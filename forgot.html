@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Forgot Password</h2>
+        <form id="forgot-form">
+            <input type="text" id="forgot-username" placeholder="Username" required>
+            <button type="submit" class="toggle-button">Send Reset Code</button>
+        </form>
+
+        <div id="reset-code-panel" class="secure-panel hidden">
+            <div class="secure-title">Security Reset Code</div>
+            <div class="secure-row">
+                <input type="password" id="generated-code" class="secure-code" value="" readonly>
+                <button type="button" id="toggle-code-visibility" class="mini-button">Show</button>
+                <button type="button" id="copy-code" class="mini-button">Copy</button>
+            </div>
+            <div class="secure-hint">Use this code on the Reset Password page within 15 minutes.</div>
+            <button type="button" id="continue-to-reset" class="toggle-button">Continue to Reset</button>
+        </div>
+
+        <p id="forgot-message" class="error"></p>
+        <p><a href="login.html">Back to Login</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

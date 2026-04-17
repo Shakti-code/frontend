@@ -1,0 +1,13 @@
+{
+  "name": "emotion-detection-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for emotion detection demo",
+  "private": true,
+  "scripts": {
+    "serve": "python -m http.server 8080",
+    "dev": "python -m http.server 8080"
+  },
+  "keywords": ["frontend", "emotion-detection"],
+  "author": "",
+  "license": "ISC"
+}

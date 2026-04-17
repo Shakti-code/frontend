@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Emotion Detection</title>
+    <!-- Digital/tech font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Face API Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api@latest/dist/face-api.min.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">
+            <h1>&#x1F3AD; Live Emotion Detection System</h1>
+            <p class="subtitle">Real-time facial emotion recognition</p>
+            <div class="status-row" aria-hidden="true">
+                <div id="model-status" class="status-chip status-loading">Models: Loading</div>
+                <div id="camera-status" class="status-chip">Camera: Off</div>
+            </div>
+            <button id="logout-btn" class="logout-button">Logout</button>
+        </div>
+
+        <div class="content-wrapper">
+            <!-- panel 1: video -->
+            <div class="panel video-panel">
+                <div class="camera-container">
+                    <video id="video" autoplay muted playsinline></video>
+                    <canvas id="canvas"></canvas>
+                    <div id="loading-indicator" class="loading">Loading Models...</div>
+                </div>
+            </div>
+
+            <!-- panel 2: primary emotion -->
+            <div class="panel emotion-panel">
+                <div class="emotion-display">
+                    <h2>Primary Emotion</h2>
+                    <div class="emotion-main">
+                        <p id="emotion-name" class="emotion-value">--</p>
+                        <p id="emotion-confidence" class="confidence">0%</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- panel 3: detailed emotions -->
+            <div class="panel detailed-panel">
+                <div class="emotions-detailed">
+                    <h3>All Emotions</h3>
+                    <div id="emotions-list" class="emotions-grid">
+                        <!-- emotions will be populated here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- panel 4: graph & stats -->
+            <div class="panel graph-panel">
+                <div class="graph-container">
+                    <h3>Emotion Trends</h3>
+                    <canvas id="emotion-graph"></canvas>
+                </div>
+                <div class="stats">
+                    <div id="face-count" class="stat-item">Faces: 0</div>
+                    <button id="toggle-btn" class="toggle-button">Start Camera</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

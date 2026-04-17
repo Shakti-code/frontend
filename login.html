@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Emotion Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Sign In</h2>
+        <form id="login-form">
+            <input type="text" id="username" placeholder="Username" required autocomplete="username">
+            <div class="input-row">
+                <input type="password" id="password" placeholder="Password" required autocomplete="current-password">
+                <button type="button" id="login-toggle-password" class="mini-button">Show</button>
+            </div>
+            <p id="login-caps" class="helper hidden">Caps Lock is on</p>
+            <p id="login-helper" class="helper"></p>
+            <button type="submit" id="login-submit" class="toggle-button">Login</button>
+        </form>
+        <p id="login-error" class="error" aria-live="polite"></p>
+        <p><a href="forgot.html">Forgot password?</a></p>
+        <p><a href="register.html">Create an account</a></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
